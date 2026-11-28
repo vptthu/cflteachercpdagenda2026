@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#081126" />
+  <meta name="description" content="Workshop Series on Building a CFL English-Rich Ecosystem, 21 November–26 December, 2026. Browse dates, topics, venues and presenters." />
+  <title>Workshop Series on Building a CFL English-Rich Ecosystem | 2026</title>
+  <style>
+    :root {
+      --ink: #142b4d;
+      --ink-deep: #0d1e39;
+      --muted: #64758d;
+      --line: #e3eaf2;
+      --background: #f5f7fb;
+      --white: #fff;
+      --blue: #245add;
+      --blue-pale: #ecf2ff;
+      --teal: #107f83;
+      --teal-pale: #e4f6f2;
+      --gold: #e6a542;
+      --gold-pale: #fff2d9;
+      --shadow: 0 16px 48px rgba(17, 39, 78, .065);
+      --radius: 22px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; color: var(--ink); background: var(--background); font: 16px/1.55 Inter, "Segoe UI", Arial, sans-serif; }
+    a { color: inherit; text-decoration: none; }
+    button, select, input { font: inherit; }
+    button { cursor: pointer; }
+    button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible { outline: 3px solid #83b0ff; outline-offset: 3px; }
+    .wrap { max-width: 1200px; margin-inline: auto; padding-inline: 32px; }
+    .site-header { background: #fff; border-bottom: 1px solid var(--line); }
+    .header-inner { min-height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
+    .brand-symbol { width: 45px; height: 45px; display: grid; place-items: center; border-radius: 14px; background: linear-gradient(140deg,#174cbb,#2876e6); color: white; font-size: 18px; font-weight: 850; letter-spacing: -.06em; flex: none; }
+    .brand-text { line-height: 1.2; }
+    .brand-text strong { display: block; color: var(--ink-deep); font-size: 26px; letter-spacing: .025em; }
+    .brand-text span { display: block; color: var(--muted); font-size: 24px; margin-top: 4px; }
+    .header-links { display: flex; gap: 24px; align-items: center; font-size: 13px; font-weight: 750; }
+    .header-links a:not(.outline-cta):hover { color: var(--blue); }
+    .outline-cta { border: 1px solid #d7e2f2; border-radius: 12px; padding: 10px 14px; background: #fff; transition: background .15s; }
+    .outline-cta:hover { background: var(--blue-pale); }
+    .hero { position: relative; overflow: hidden; background: linear-gradient(116deg, #102649 0%, #18396b 55%, #225da1 100%); color: white; }
+    .hero::before, .hero::after { content: ""; position: absolute; pointer-events: none; border: 1px solid rgba(255,255,255,.105); border-radius: 50%; }
+    .hero::before { width: 590px; height: 590px; right: -110px; top: -260px; }
+    .hero::after { width: 760px; height: 760px; right: -140px; top: -320px; }
+    .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0,1.25fr) minmax(270px,.75fr); align-items: center; gap: 54px; padding-block: 70px 77px; }
+    .eyebrow { font-size: 11px; font-weight: 850; letter-spacing: .22em; text-transform: uppercase; }
+    .hero .eyebrow { color: #9bd7ff; }
+    h1 { margin: 18px 0 16px; font-size: clamp(38px,4.8vw,64px); line-height: 1.07; max-width: 700px; letter-spacing: -.055em; font-weight: 850; }
+    .hero-lead { color: #d5e1f4; margin: 0; max-width: 570px; font-size: 16px; line-height: 1.75; }
+    .hero-tags { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+    .hero-tag { display: inline-flex; gap: 7px; align-items: center; border: 1px solid rgba(255,255,255,.25); background: rgba(255,255,255,.08); color: #f2f6ff; border-radius: 999px; padding: 8px 13px; font-size: 12px; font-weight: 700; }
+    .hero-card { border: 1px solid rgba(255,255,255,.2); background: rgba(255,255,255,.1); backdrop-filter: blur(12px); border-radius: 25px; padding: 28px; box-shadow: 0 24px 60px rgba(0,0,0,.12); }
+    .hero-card .eyebrow { color: #c6daff; letter-spacing: .14em; }
+    .hero-date { font-weight: 850; font-size: 41px; line-height: 1.12; letter-spacing: -.04em; margin: 18px 0 6px; }
+    .hero-date span { font-size: 20px; font-weight: 650; color: #bdd8ff; letter-spacing: 0; }
+    .hero-small { color: #d7e4f7; font-size: 13px; }
+    .hero-card hr { border: 0; border-top: 1px solid rgba(255,255,255,.2); margin: 24px 0; }
+    .hero-info { display: grid; grid-template-columns: 1fr 1fr; gap: 13px; }
+    .hero-info strong { display: block; font-size: 27px; line-height: 1.3; }
+    .hero-info span { display: block; font-size: 11px; color: #d5e3f8; margin-top: 4px; }
+    .main { padding-block: 42px 90px; }
+    .overview { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 14px; margin-bottom: 56px; }
+    .stat { padding: 23px 24px; background: #fff; border: 1px solid var(--line); border-radius: 17px; min-width: 0; }
+    .stat .label { font-size: 11px; text-transform: uppercase; font-weight: 800; color: var(--muted); letter-spacing: .09em; }
+    .stat .number { font-size: 28px; font-weight: 850; margin-top: 4px; letter-spacing: -.03em; white-space: nowrap; }
+    .stat .detail { color: var(--muted); font-size: 12px; }
+    .section-head { display:flex; justify-content:space-between; align-items:end; gap: 24px; margin-bottom: 22px; }
+    h2 { margin: 6px 0 0; font-size: clamp(27px,3vw,35px); letter-spacing: -.04em; line-height: 1.18; }
+    .section-summary { color: var(--muted); font-size: 13px; margin: 8px 0 0; }
+    .toolbar { display:flex; flex-wrap:wrap; justify-content:space-between; gap: 12px; margin-bottom: 23px; }
+    .tabs { display: flex; gap: 5px; align-items: center; padding: 5px; background: #e9eef7; border-radius: 13px; }
+    .tabs button { background: transparent; color: #63748f; border: none; border-radius: 10px; padding: 9px 16px; font-size: 13px; font-weight: 800; transition: .15s; white-space: nowrap; }
+    .tabs button[aria-pressed="true"] { background: white; box-shadow: 0 2px 8px #24406f18; color: var(--blue); }
+    .filters { display:flex; flex-wrap:wrap; gap:9px; }
+    .filters select, .filters input { min-height: 45px; border: 1px solid #dce5ef; border-radius: 12px; background: white; color: var(--ink); padding: 0 13px; font-size: 13px; }
+    .filters select { max-width: 185px; }
+    .filters input { width: 185px; }
+    .filters input::placeholder { color: #8a97a9; }
+    .agenda-grid { display:grid; grid-template-columns: minmax(0, 1fr) 270px; gap: 25px; align-items: start; }
+    .agenda-list { display: grid; gap: 15px; }
+    .agenda-item { background: white; border: 1px solid var(--line); border-radius: var(--radius); display: grid; grid-template-columns: 145px minmax(0,1fr); gap: 0; box-shadow: var(--shadow); overflow: hidden; }
+    .agenda-item.bmt { border-color: #f0d7a0; }
+    .date-pane { border-right: 1px solid var(--line); padding: 25px 20px; display:flex; flex-direction:column; align-items: center; justify-content: flex-start; text-align:center; background: #fbfcfe; }
+    .bmt .date-pane { background: #fffcf5; border-right-color: #f0e4ca; }
+    .month-name { font-weight: 850; letter-spacing: .12em; font-size: 11px; text-transform: uppercase; color: var(--blue); }
+    .bmt .month-name { color: #986417; }
+    .date-numerals { font-size: 34px; line-height: 1.17; font-weight: 850; letter-spacing: -.075em; margin-top: 11px; white-space: nowrap; }
+    .day-label { margin-top: 7px; font-size: 12px; color: var(--muted); font-weight: 650; }
+    .item-body { padding: 25px 27px 23px; }
+    .item-top { display:flex; justify-content:space-between; flex-wrap:wrap; align-items:center; gap: 8px; margin-bottom: 10px; }
+    .session-number { font-size: 11px; text-transform: uppercase; letter-spacing: .13em; font-weight: 850; color: var(--muted); }
+    .status { border-radius: 99px; font-size: 10px; text-transform: uppercase; font-weight: 850; letter-spacing: .06em; padding: 5px 9px; }
+    .status.past { background:#edf1f5; color:#718098; }
+    .status.future { background:var(--blue-pale); color:#335ac4; }
+    .status.today { background:var(--teal-pale); color:var(--teal); }
+    .topic { font-size: 19px; font-weight: 800; line-height: 1.42; letter-spacing: -.02em; margin: 0 0 17px; }
+    .session-meta { display:flex; align-items:center; flex-wrap:wrap; column-gap: 20px; row-gap: 9px; padding-top: 16px; border-top: 1px solid var(--line); }
+    .meta { display:inline-flex; align-items:center; gap: 8px; color:#556881; font-size: 12px; font-weight: 650; }
+    .meta svg { flex:none; width: 15px; height: 15px; stroke: #6b83a6; }
+    .presenter-line { display: flex; flex-wrap: wrap; align-items:center; gap: 7px; margin-top: 15px; }
+    .presenter-title { text-transform: uppercase; font-size: 10px; letter-spacing: .095em; font-weight:850; color:#8a96a8; margin-right:4px; }
+    .person { font-size: 11px; font-weight: 750; color: #314a75; border-radius: 999px; padding: 5px 10px; background: #edf3fb; }
+    .aside { display:grid; gap:16px; position:sticky; top: 18px; }
+    .aside-card { padding: 23px; border: 1px solid var(--line); border-radius: 20px; background: white; }
+    .aside-card.primary { background: var(--ink); color: white; border-color: var(--ink); }
+    .aside h3 { font-size: 15px; letter-spacing: -.015em; margin: 0 0 15px; }
+    .aside .overline { text-transform: uppercase; font-size: 10px; letter-spacing:.14em; color:#adc5e8; font-weight: 850; }
+    .next-date { font-size: 25px; font-weight: 850; line-height: 1.2; margin: 13px 0 8px; letter-spacing: -.03em; }
+    .next-topic { color: #dce8f9; font-size: 13px; line-height: 1.55; }
+    .next-time { display:flex; align-items:center; gap:7px; color:#f5c77b; font-size: 12px; font-weight: 750; margin-top: 14px; }
+    .aside-list { list-style:none; padding:0; margin:0; display:grid; gap:13px; }
+    .aside-list li { display:flex; gap: 9px; align-items: start; font-size: 12px; color: #596d85; }
+    .small-icon { width:18px; height:18px; display:inline-grid; place-items:center; border-radius:6px; background:var(--blue-pale); flex:none; color: var(--blue); font-weight:850; font-size:10px; }
+    .aside-note { color:#77869b; font-size:11px; line-height:1.65; margin: 17px 0 0; }
+    .download-actions { display:flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding: 12px 16px; border-radius:12px; border:1px solid transparent; font-size: 12px; font-weight:800; transition:transform .12s, background .15s; }
+    .btn:hover { transform:translateY(-1px); }
+    .btn-primary { background:var(--blue); color:white; }
+    .btn-primary:hover { background:#174ec9; }
+    .btn-secondary { color:var(--ink); background:white; border-color:#d8e2ed; }
+    .btn-secondary:hover { background:#edf3fc; }
+    .empty { background: white; text-align:center; padding: 50px 25px; border:1px dashed #cbd7e5; border-radius: 20px; }
+    .empty h3 { margin: 0 0 6px; }
+    .empty p { margin: 0; color:var(--muted); }
+    .footer { background:#fff; border-top:1px solid var(--line); }
+    .footer-inner { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; padding-block:25px; font-size:12px; color:#77869c; }
+    .footer strong { color:var(--ink); }
+    .compact .agenda-item { grid-template-columns: 120px 1fr; }
+    .compact .date-pane { padding-block: 18px; }
+    .compact .date-numerals { font-size: 26px; }
+    .compact .item-body { padding: 18px 24px; }
+    .compact .topic { font-size: 16px; margin-bottom: 11px; }
+    .compact .presenter-line { margin-top: 11px; }
+    .compact .session-meta { padding-top: 11px; }
+    @media (max-width: 1020px) {
+      .hero-grid { gap:24px; }
+      .agenda-grid { grid-template-columns: minmax(0,1fr) 245px; gap: 16px; }
+      .toolbar { gap:15px; }
+    }
+    @media (max-width: 820px) {
+      .hero-grid { grid-template-columns:1fr; padding-block:54px; }
+      .hero-card { max-width: 470px; }
+      .overview { grid-template-columns: repeat(2,minmax(0,1fr)); }
+      .agenda-grid { grid-template-columns: 1fr; }
+      .aside { position:static; grid-template-columns: repeat(2,minmax(0,1fr)); }
+      .header-links a:not(.outline-cta) { display:none; }
+    }
+    @media (max-width: 575px) {
+      .wrap { padding-inline: 18px; }
+      .header-inner { min-height: 75px; }
+      .brand-text strong { font-size: 22px; }
+      .brand-text span { font-size: 20px; }
+      .header-links { gap:0; }
+      .outline-cta { font-size:11px; padding:9px 10px; }
+      .hero-grid { padding-block: 46px 49px; }
+      h1 { font-size: 40px; }
+      .hero-card { padding:24px; }
+      .hero-date { font-size:36px; }
+      .main { padding-block:26px 55px; }
+      .overview { gap:9px; margin-bottom:39px; }
+      .stat { padding:17px 16px; }
+      .stat .number { font-size:24px; }
+      .section-head { align-items:start; }
+      .toolbar, .filters { width:100%; }
+      .tabs { width:100%; }
+      .tabs button { flex:1; padding:9px 8px; }
+      .filters select { max-width:none; width:calc(50% - 5px); }
+      .filters input { width:100%; }
+      .agenda-item, .compact .agenda-item { grid-template-columns: 98px minmax(0,1fr); border-radius:17px; }
+      .date-pane, .compact .date-pane { padding:21px 10px; }
+      .date-numerals, .compact .date-numerals { font-size: 24px; margin-top:12px; }
+      .day-label { font-size:10px; }
+      .item-body, .compact .item-body { padding:18px 15px; }
+      .topic, .compact .topic { font-size:15px; line-height:1.4; }
+      .session-meta { gap:9px; }
+      .meta { font-size: 11px; }
+      .presenter-title { width:100%; }
+      .aside { grid-template-columns:1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition:none !important; } }
+    @media print {
+      @page { size:A4; margin:14mm; }
+      body { background:#fff; color:#000; font-size:11pt; }
+      .site-header, .hero-card, .overview, .toolbar, .aside, .download-actions, .footer { display:none !important; }
+      .hero { color:#10203c; background:none; }
+      .hero-grid { display:block; padding:0 0 12px; }
+      .hero .eyebrow { color:#244c87; }
+      h1 { font-size:25pt; margin:5px 0; }
+      .hero-lead { color:#444; font-size:10pt; }
+      .hero-tags { display:none; }
+      .main { padding:8px 0; }
+      .wrap { max-width:unset; padding:0; }
+      .section-head { margin-bottom:14px; }
+      h2 { font-size:20pt; }
+      .agenda-grid { display:block; }
+      .agenda-list { display:block; }
+      .agenda-item, .compact .agenda-item { display:grid; grid-template-columns:100px 1fr; page-break-inside:avoid; break-inside:avoid; margin-bottom:10px; box-shadow:none; border:1px solid #bbb; }
+      .date-pane { padding:15px 10px; background:#fff; }
+      .item-body { padding:13px 17px; }
+      .date-numerals { font-size:22pt; }
+      .topic { font-size:12pt; margin-bottom:8px; }
+      .status { border:1px solid #bbb; background:#fff !important; color:#333 !important; }
+      .meta, .presenter-title, .person, .day-label { color:#444; }
+    }
+  
+@media screen {
+:root {--ink:#f6fbff;--ink-deep:#f6fbff;--muted:#9ee7ff;--line:#2ee6ff;--background:#081126;--white:#f6fbff;--blue:#b8ff2c;--blue-pale:#11203d;--teal:#ffd84d;--teal-pale:#20263b;--gold:#ffd84d;--shadow:none;}
+html {background:#050816;} body {max-width:1120px;margin:30px auto;background:radial-gradient(circle at top left,#132b63 0%,#081126 42%,#050816 100%);box-shadow:0 0 0 1px rgba(46,230,255,.35),0 0 28px rgba(46,230,255,.18),0 0 72px rgba(255,216,77,.12);} 
+.wrap {max-width:100%;padding-inline:48px;}
+.site-header,.footer {background:transparent;border-color:rgba(46,230,255,.45);}
+.brand-text strong,.brand-text span,.header-links a {color:#f6fbff;}
+.brand-symbol {background:rgba(46,230,255,.08);border:1px solid #2ee6ff;border-radius:0;color:#f6fbff;font-family:Georgia,serif;box-shadow:0 0 16px rgba(46,230,255,.28);}
+.outline-cta,.outline-cta:hover {background:rgba(184,255,44,.08);border:1px solid #b8ff2c;border-radius:0;color:#f6fbff;box-shadow:0 0 14px rgba(184,255,44,.15) inset;}
+.hero {background:transparent;}
+.hero::before,.hero::after {border:0;border-radius:0;width:340px;height:300px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20340%20300%22%20fill%3D%22none%22%20stroke%3D%22%232ee6ff%22%20stroke-width%3D%221.1%22%20opacity%3D%22.75%22%3E%3Cpath%20d%3D%22M340%20220%20Q240%20195%20175%20117%20T70%2012%20M270%20190%20Q225%20117%20245%2075%20M196%20143%20Q120%20165%2075%20120%20M150%2090%20Q170%2035%20135%2010%20M340%20260%20Q270%20245%20240%20203%22%2F%3E%3Cpath%20d%3D%22M114%2055%20Q68%2052%2070%2012%20Q112%2019%20114%2055%20M148%2090%20Q107%2084%2096%2048%20Q146%2054%20148%2090%20M175%20117%20Q164%2067%20187%2042%20Q208%2088%20175%20117%20M196%20143%20Q141%20155%20115%20121%20Q165%20118%20196%20143%20M225%20167%20Q206%20113%20237%2096%20Q254%20140%20225%20167%20M270%20190%20Q265%20145%20296%20122%20Q310%20168%20270%20190%20M300%20209%20Q254%20222%20230%20197%20Q269%20184%20300%20209%20M245%2075%20Q221%2036%20248%2026%20Q277%2025%20286%2058%20Q269%2049%20259%2067%20Q248%2057%20245%2075%22%2F%3E%3Cpath%20d%3D%22M0%20250%20Q90%20230%20170%20253%20M0%20259%20Q90%20241%20170%20262%20M0%20270%20Q90%20250%20170%20271%20M0%20281%20Q90%20261%20170%20282%22%2F%3E%3C%2Fsvg%3E") center/contain no-repeat;}
+.hero::before {right:0;top:0;} .hero::after {left:-50px;right:auto;top:auto;bottom:-190px;transform:rotate(180deg);opacity:.65;}
+.hero-grid {grid-template-columns:1.25fr .75fr;gap:44px;padding-block:62px 42px;align-items:end;}
+h1,h2,.hero-date,.date-numerals,.topic,.next-date {font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:.035em;}
+h1 {font-size:clamp(36px,5vw,62px);text-transform:uppercase;line-height:1.12;color:#f6fbff;text-shadow:0 0 20px rgba(46,230,255,.14);} 
+.hero .eyebrow,.hero-card .eyebrow,.hero-lead,.hero-small,.hero-info span,.hero-date span {color:#b8f4ff;}
+.hero-card {background:transparent;backdrop-filter:none;border:0;border-bottom:1px solid rgba(46,230,255,.55);border-radius:0;box-shadow:none;padding:0 0 22px;}
+.hero-tag {border-radius:0;background:rgba(255,216,77,.08);color:#fffbe8;border:1px solid #ffd84d;box-shadow:0 0 12px rgba(255,216,77,.18);}
+.overview {gap:0;margin-bottom:45px;border-block:1px solid rgba(46,230,255,.45);} 
+.stat {background:transparent;border:0;border-right:1px solid rgba(46,230,255,.45);border-radius:0;padding:17px 15px;}.stat:last-child{border-right:0;}
+.stat .label,.stat .detail {color:#9ee7ff;} .stat .number {font-family:Georgia,serif;font-weight:400;color:#ffd84d;text-shadow:0 0 14px rgba(255,216,77,.18);} 
+.main {padding-block:20px 48px;}
+.tabs {background:rgba(17,32,61,.82);border:1px solid #2ee6ff;border-radius:0;box-shadow:0 0 18px rgba(46,230,255,.12) inset;}.tabs button{color:#d7feff;border-radius:0;}.tabs button[aria-pressed=true]{background:#b8ff2c;color:#081126;box-shadow:0 0 15px rgba(184,255,44,.28);}
+.filters select,.filters input {background:#0c1733;color:#f6fbff;border-color:#2ee6ff;border-radius:0;box-shadow:0 0 10px rgba(46,230,255,.08) inset;}.filters input::placeholder {color:#90dcef;}
+.agenda-grid {display:block;}.agenda-list {grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 40px;}
+.agenda-item,.compact .agenda-item {display:flex;flex-direction:column;background:transparent;border:0;border-radius:0;box-shadow:none;overflow:visible;min-width:0;}
+.date-pane,.bmt .date-pane,.compact .date-pane {background:linear-gradient(90deg,rgba(46,230,255,.13),rgba(255,216,77,.08));border:1px solid rgba(46,230,255,.65);border-left:4px solid #ffd84d;display:flex;flex-direction:row;align-items:baseline;justify-content:flex-start;gap:12px;padding:8px 14px 10px;text-align:left;box-shadow:0 0 18px rgba(46,230,255,.14),0 0 22px rgba(255,216,77,.08) inset;}
+.month-name,.bmt .month-name {color:#b8ff2c;order:2;text-shadow:0 0 10px rgba(184,255,44,.18);}.date-numerals,.compact .date-numerals {order:1;font-size:38px;margin:0;color:#f6fbff;text-shadow:0 0 14px rgba(46,230,255,.16);}.day-label{order:3;margin:0;color:#ffd84d;font-weight:700;}
+.item-body,.compact .item-body {padding:13px 0 0;}.topic,.compact .topic {font-size:23px;line-height:1.3;letter-spacing:.01em;margin-bottom:13px;color:#f6fbff;}.session-meta {border-color:rgba(46,230,255,.42);padding-top:10px;}.meta,.meta svg,.presenter-title,.session-number{color:#c7fbff;stroke:#2ee6ff;}.person{background:rgba(46,230,255,.07);border:1px solid rgba(46,230,255,.45);border-radius:0;color:#f6fbff;}.status {border-radius:0;}.status.past,.status.future,.status.today {background:#0f1b36;color:#f6fbff;border:1px solid #2ee6ff;}.status.future{background:#ffd84d;color:#081126;border-color:#ffd84d;box-shadow:0 0 14px rgba(255,216,77,.2);}.status.today{background:#b8ff2c;color:#081126;border-color:#b8ff2c;box-shadow:0 0 16px rgba(184,255,44,.24);} 
+.aside {position:static;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:38px;border-top:1px solid rgba(46,230,255,.45);padding-top:24px;}.aside-card,.aside-card.primary,.empty {background:rgba(8,17,38,.4);border:1px solid rgba(46,230,255,.45);border-radius:0;color:#f6fbff;box-shadow:0 0 16px rgba(46,230,255,.08) inset;}.aside-list li,.aside-note,.next-topic,.aside .overline,.footer-inner {color:#c7fbff;}.next-date {color:#ffd84d;text-shadow:0 0 14px rgba(255,216,77,.14);} .small-icon{border-radius:0;}.btn{border-radius:0;}.btn-primary,.btn-primary:hover{background:#ffd84d;color:#081126;border-color:#ffd84d;box-shadow:0 0 18px rgba(255,216,77,.22);}.btn-secondary,.btn-secondary:hover{background:transparent;color:#f6fbff;border-color:#2ee6ff;box-shadow:0 0 14px rgba(46,230,255,.09) inset;}.footer {position:relative;}.footer::before{content:'';position:absolute;right:0;bottom:0;width:170px;height:100px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org/2000/svg%22%20viewBox%3D%220%200%20340%20300%22%20fill%3D%22none%22%20stroke%3D%22%232ee6ff%22%20stroke-width%3D%221.1%22%20opacity%3D%22.75%22%3E%3Cpath%20d%3D%22M340%20220%20Q240%20195%20175%20117%20T70%2012%20M270%20190%20Q225%20117%20245%2075%20M196%20143%20Q120%20165%2075%20120%20M150%2090%20Q170%2035%20135%2010%20M340%20260%20Q270%20245%20240%20203%22%2F%3E%3Cpath%20d%3D%22M114%2055%20Q68%2052%2070%2012%20Q112%2019%20114%2055%20M148%2090%20Q107%2084%2096%2048%20Q146%2054%20148%2090%20M175%20117%20Q164%2067%20187%2042%20Q208%2088%20175%20117%20M196%20143%20Q141%20155%20115%20121%20Q165%20118%20196%20143%20M225%20167%20Q206%20113%20237%2096%20Q254%20140%20225%20167%20M270%20190%20Q265%20145%20296%20122%20Q310%20168%20270%20190%20M300%20209%20Q254%20222%20230%20197%20Q269%20184%20300%20209%20M245%2075%20Q221%2036%20248%2026%20Q277%2025%20286%2058%20Q269%2049%20259%2067%20Q248%2057%20245%2075%22%2F%3E%3Cpath%20d%3D%22M0%20250%20Q90%20230%20170%20253%20M0%20259%20Q90%20241%20170%20262%20M0%20270%20Q90%20250%20170%20271%20M0%20281%20Q90%20261%20170%20282%22%2F%3E%3C%2Fsvg%3E") center/contain no-repeat;pointer-events:none;opacity:.55;}.footer-inner{position:relative;}
+@media(max-width:780px){body{margin:12px;}.wrap{padding-inline:24px;}.hero-grid{grid-template-columns:1fr;gap:28px;}.agenda-list{gap:28px 24px;}.overview{grid-template-columns:repeat(2,minmax(0,1fr));}.stat:nth-child(2){border-right:0;}}
+@media(max-width:550px){body{margin:0;}.wrap{padding-inline:22px;}.agenda-list,.aside{grid-template-columns:1fr;}.hero-grid{padding-block:38px 28px;}.hero::before{opacity:.45;width:240px;}.date-numerals,.compact .date-numerals{font-size:34px;}.topic,.compact .topic{font-size:21px;}.hero-card{max-width:100%;}.header-inner{gap:8px;}.stat{padding:12px 8px;}}
+}
+
+
+.aside { grid-template-columns: minmax(0,1fr); }
+
+/* Keep the two venue groups in independent vertical columns. */
+.agenda-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); align-items:start; }
+.agenda-column { display:flex; flex-direction:column; gap:32px; min-width:0; }
+@media screen and (max-width:550px) { .agenda-list { grid-template-columns:1fr; } .agenda-column:empty { display:none; } }
+@media print { .agenda-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); } .agenda-column { gap:10px; } }
+@media screen { h1 { font-size:clamp(28px,3.8vw,47px); overflow-wrap:normal; } }
+@media screen and (max-width:900px) { .header-inner { flex-wrap:wrap; padding-block:16px; } .brand { flex-basis:100%; } .header-links { flex-wrap:wrap; } }
+</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="#top" class="brand" aria-label="Go to beginning of workshop agenda">
+        <span class="brand-text"><strong>CENTER FOR FOREIGN LANGUAGES</strong><span>Can Tho University · Teacher Continuous Professional Development</span></span>
+      </a>
+      <nav class="header-links" aria-label="Main navigation">
+        <a href="#agenda"></a>
+        <a class="outline-cta" href="#agenda">Explore agenda ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">EVENT SCHEDULE · ESL PROFESSIONAL DEVELOPMENT 2026</div>
+          <h1 id="page-title">Workshop Series on<br>Building a CFL<br>English-Rich Ecosystem</h1>
+          <p class="hero-lead">A workshop series exploring communicative language teaching, task-based and project-based learning, scaffolding 1, feedback, AI, and STEAM integration.</p>
+        </div>
+        <div class="hero-card" aria-label="Date overview">
+          <div class="eyebrow">Workshop timeline</div>
+          <div class="hero-date">21 NOV <span>→</span><br>26 DEC <span>2026</span></div>
+          <div class="hero-small"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap main">
+
+      <section id="agenda" aria-labelledby="agenda-title">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow" style="color:var(--blue)">LEARN · APPLY · REFLECT</div>
+            <h2 id="agenda-title">Workshop agenda</h2>
+          </div>
+        </div>
+
+        <div class="toolbar" aria-label="Agenda controls">
+          <div class="tabs" role="group" aria-label="Month filter">
+            <button type="button" class="month-tab" data-month="all" aria-pressed="true">All sessions</button>
+            <button type="button" class="month-tab" data-month="11" aria-pressed="false">November</button>
+            <button type="button" class="month-tab" data-month="12" aria-pressed="false">December</button>
+          </div>
+          <div class="filters">
+            <select id="venue-filter" aria-label="Filter by venue"><option value="all">All venues</option><option value="Room 9">Room 9</option><option value="BMT">BMT</option></select>
+            <select id="presenter-filter" aria-label="Filter by presenter"><option value="all">All presenters</option><option value="Mr. Binh">Mr. Binh</option><option value="Ms. Thu">Ms. Thu</option><option value="Mr. Bao">Mr. Bao</option><option value="Ms. Hien">Ms. Hien</option><option value="Ms. Ky Anh">Ms. Ky Anh</option><option value="Mr. Chuong">Mr. Chuong</option></select>
+            <input id="search-filter" type="search" placeholder="Search topics..." aria-label="Search workshop topics" />
+          </div>
+        </div>
+
+        <div class="agenda-grid">
+          <div>
+            <div id="agenda-list" class="agenda-list" aria-live="polite"></div>
+            <div id="empty-state" class="empty" hidden>
+              <h3>No sessions found</h3><p>Try changing your filters or clearing your search.</p>
+              <button class="btn btn-secondary" id="reset-filters" type="button" style="margin-top:18px">Reset filters</button>
+            </div>
+            <div class="download-actions">
+              <button type="button" class="btn btn-primary" id="print-button">▤ &nbsp; Print / Save as PDF</button>
+              <button type="button" class="btn btn-secondary" id="view-button" aria-pressed="false">☷ &nbsp; Compact view</button>
+            </div>
+          </div>
+          <aside class="aside" aria-label="Helpful schedule information">
+            <div class="aside-card primary" id="next-card">
+              <div class="overline">Coming up</div>
+              <div id="next-date" class="next-date">—</div>
+              <div id="next-topic" class="next-topic">Loading schedule…</div>
+              <div id="next-time" class="next-time"></div>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><span><strong>Workshop Series on Building a CFL English-Rich Ecosystem</strong> · 2026</span><span>All times: Vietnam (UTC+7) · Schedule subject to organizer updates.</span></div></footer>
+
+  <script>
+  (function () {
+    'use strict';
+    // Dates, times, venues, topics and presenter names are transcribed from the supplied schedule.
+    // Weekend blocks remain date ranges: the original did not give separate agendas for each day.
+    const sessions = [
+      { id: 1, dates: ['2026-11-21', '2026-11-22'], dayLabel: 'SATURDAY–SUNDAY', dateDisplay: '21–22', month: 11, start: '14:30', end: '16:30', venue: 'Room 9', topic: 'Communicative approach & Introduction to Task-based Language Teaching', presenters: ['Mr. Binh', 'Ms. Thu'] },
+      { id: 2, dates: ['2026-11-28', '2026-11-29'], dayLabel: 'SATURDAY–SUNDAY', dateDisplay: '28–29', month: 11, start: '14:30', end: '16:30', venue: 'Room 9', topic: 'Task-based Learning vs Project-based Learning & Scaffolding 1', presenters: ['Ms. Thu', 'Mr. Bao'] },
+      { id: 3, dates: ['2026-12-05', '2026-12-06'], dayLabel: 'SATURDAY–SUNDAY', dateDisplay: '05–06', month: 12, start: '14:30', end: '16:30', venue: 'Room 9', topic: 'Scaffolding 2, Integrated Four-Skill Teaching', presenters: ['Mr. Bao', 'Ms. Hien'] },
+      { id: 4, dates: ['2026-12-12', '2026-12-13'], dayLabel: 'SATURDAY–SUNDAY', dateDisplay: '12–13', month: 12, start: '14:30', end: '16:30', venue: 'Room 9', topic: 'Formative Assessment & Feedback, AI Enhanced ESL Teaching', presenters: ['Ms. Thu', 'Ms. Ky Anh'] },
+      { id: 5, dates: ['2026-12-19', '2026-12-20'], dayLabel: 'SATURDAY–SUNDAY', dateDisplay: '19–20', month: 12, start: '14:30', end: '16:30', venue: 'Room 9', topic: 'Active Learning & Classroom Interaction + Authentic Materials & Learning Beyond the Classroom', presenters: ['Ms. Thu', 'Mr. Chuong'] },
+      { id: 6, dates: ['2026-12-26'], dayLabel: 'SATURDAY', dateDisplay: '26', month: 12, start: '08:30', end: '10:30', venue: 'BMT', topic: 'Differentiated Instructions', presenters: ['Ms. Thu'] },
+      { id: 7, dates: ['2026-12-26'], dayLabel: 'SATURDAY', dateDisplay: '26', month: 12, start: '14:30', end: '16:30', venue: 'BMT', topic: 'Project-Based Learning & STEAM Integration', presenters: ['Ms. Thu'] }
+    ];
+
+    const list = document.getElementById('agenda-list');
+    const emptyState = document.getElementById('empty-state');
+    const venueSelect = document.getElementById('venue-filter');
+    const presenterSelect = document.getElementById('presenter-filter');
+    const searchInput = document.getElementById('search-filter');
+    const monthButtons = Array.from(document.querySelectorAll('.month-tab'));
+    let activeMonth = 'all';
+
+    const icon = {
+      clock: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+      pin: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>'
+    };
+    function vnNow() { // Read the present moment in the same timezone as the workshop schedule.
+      const parts = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Ho_Chi_Minh', year:'numeric', month:'2-digit', day:'2-digit', hour:'2-digit', minute:'2-digit', hourCycle:'h23' }).formatToParts(new Date());
+      const p = Object.fromEntries(parts.filter(x => x.type !== 'literal').map(x => [x.type,x.value]));
+      return { date: `${p.year}-${p.month}-${p.day}`, hm: `${p.hour}:${p.minute}` };
+    }
+    function status(s, now) {
+      const last = s.dates[s.dates.length - 1];
+      if (now.date > last || (now.date === last && now.hm >= s.end)) return ['past', 'Completed'];
+      if (s.dates.includes(now.date)) {
+        if (now.hm >= s.start && now.hm < s.end) return ['today', 'In session'];
+        if (now.hm < s.start) return ['today', 'Today'];
+        if (now.date !== last) return ['future', 'Next day ahead'];
+      }
+      return ['future', 'Upcoming'];
+    }
+    function dateLabel(s) { return `${s.dateDisplay} ${s.month === 11 ? 'Nov' : 'Dec'} 2026`; }
+    function render() {
+      const query = searchInput.value.trim().toLocaleLowerCase();
+      const filtered = sessions.filter(s =>
+        (activeMonth === 'all' || s.month === Number(activeMonth)) &&
+        (venueSelect.value === 'all' || s.venue === venueSelect.value) &&
+        (presenterSelect.value === 'all' || s.presenters.includes(presenterSelect.value)) &&
+        (!query || `${s.topic} ${s.presenters.join(' ')} ${s.venue} ${dateLabel(s)}`.toLocaleLowerCase().includes(query))
+      );
+      const now = vnNow();
+      const leftColumn = document.createElement('div');
+      const rightColumn = document.createElement('div');
+      leftColumn.className = rightColumn.className = 'agenda-column';
+      list.replaceChildren(leftColumn, rightColumn);
+      filtered.forEach(s => {
+        const [statusKind, statusText] = status(s, now);
+        const card = document.createElement('article');
+        card.className = 'agenda-item' + (s.venue === 'BMT' ? ' bmt' : '');
+        // All strings here are in trusted, fixed in-file data (no user input interpolated).
+        card.innerHTML = `
+          <div class="date-pane" aria-label="${dateLabel(s)}">
+            <div class="month-name">${s.month === 11 ? 'NOVEMBER' : 'DECEMBER'}</div>
+            <div class="date-numerals">${s.dateDisplay}</div>
+            <div class="day-label">${s.dayLabel}</div>
+          </div>
+          <div class="item-body">
+            <div class="item-top"><span class="session-number">WORKSHOP ${String(s.id).padStart(2, '0')}</span><span class="status ${statusKind}">${statusText}</span></div>
+            <h3 class="topic">${s.topic}</h3>
+            <div class="session-meta">
+              <span class="meta">${icon.clock}<time>${s.start}–${s.end}</time></span>
+              <span class="meta">${icon.pin}<span>${s.venue}</span></span>
+            </div>
+            <div class="presenter-line"><span class="presenter-title">Presenters</span>${s.presenters.map(p => `<span class="person">${p}</span>`).join('')}</div>
+          </div>`;
+        (s.id <= 5 ? leftColumn : rightColumn).append(card);
+      });
+      emptyState.hidden = filtered.length > 0;
+    }
+    function renderNext() {
+      const now = vnNow();
+      const next = sessions.find(s => status(s, now)[0] !== 'past');
+      const date = document.getElementById('next-date');
+      const topic = document.getElementById('next-topic');
+      const time = document.getElementById('next-time');
+      if (!next) {
+        date.textContent = 'Series complete';
+        topic.textContent = 'All scheduled workshop dates have passed.';
+        time.textContent = '✓ Workshop schedule concluded';
+      } else {
+        date.textContent = dateLabel(next);
+        topic.textContent = next.topic;
+        time.textContent = `${next.start}–${next.end} · ${next.venue}`;
+      }
+    }
+    monthButtons.forEach(button => button.addEventListener('click', () => {
+      activeMonth = button.dataset.month;
+      monthButtons.forEach(b => b.setAttribute('aria-pressed', String(b === button)));
+      render();
+    }));
+    [venueSelect, presenterSelect].forEach(element => element.addEventListener('change', render));
+    searchInput.addEventListener('input', render);
+    document.getElementById('reset-filters').addEventListener('click', () => {
+      activeMonth = 'all'; venueSelect.value = 'all'; presenterSelect.value = 'all'; searchInput.value = '';
+      monthButtons.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.month === 'all')));
+      render();
+    });
+    document.getElementById('print-button').addEventListener('click', () => window.print());
+    const viewButton = document.getElementById('view-button');
+    viewButton.addEventListener('click', () => {
+      const compact = list.classList.toggle('compact');
+      viewButton.setAttribute('aria-pressed', String(compact));
+      viewButton.innerHTML = compact ? '▤ &nbsp; Comfortable view' : '☷ &nbsp; Compact view';
+    });
+    render(); renderNext();
+    // Refresh 'today' and 'upcoming' badges if the page is left open.
+    window.setInterval(() => { render(); renderNext(); }, 60 * 1000);
+  })();
+  </script>
+</body>
+</html>
